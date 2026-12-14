@@ -1,0 +1,243 @@
+/* よみごろ：公開ページの見た目（アプリの色 src/constants/theme.ts の Colors に合わせる） */
+:root {
+  --background: #f6f3e8; /* 生成り */
+  --text: #1f2a1e; /* 濃い緑がかった黒 */
+  --text-secondary: #6b7565; /* うすい文字 */
+  --primary: #4e7a3e; /* 森の緑 */
+  --primary-soft: #e3ebd8; /* うすい緑 */
+  --accent: #c9853e; /* ランプの色 */
+  --wood: #6b4a2f; /* 木の色 */
+  --border: #dce2d0; /* 線 */
+  --card: #ffffff; /* カード */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+a {
+  color: var(--primary);
+}
+
+.header {
+  background: var(--primary);
+  color: #fff;
+}
+
+.header-inner,
+.main,
+.footer-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.logo {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.nav a[aria-current="page"],
+.nav a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.main {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+h1 {
+  font-size: 28px;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+  color: var(--wood);
+}
+
+h3 {
+  font-size: 16px;
+  margin: 20px 0 4px;
+  color: var(--primary);
+}
+
+.lead {
+  color: var(--text-secondary);
+  margin: 0 0 24px;
+}
+
+.date {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px 22px;
+  margin: 0 0 18px;
+}
+
+.card > :last-child {
+  margin-bottom: 0;
+}
+
+.card p {
+  margin: 0 0 10px;
+}
+
+ul,
+ol {
+  margin: 0 0 10px;
+  padding-left: 1.4em;
+}
+
+li {
+  margin: 2px 0;
+}
+
+.note {
+  background: var(--primary-soft);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 0 0 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background: var(--primary-soft);
+  white-space: nowrap;
+}
+
+.hero {
+  text-align: center;
+  padding: 16px 0 8px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  color: var(--primary);
+}
+
+.hero .lead {
+  margin-bottom: 20px;
+}
+
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 0 0 18px;
+}
+
+.link-card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px 20px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.link-card:hover {
+  border-color: var(--primary);
+}
+
+.link-card strong {
+  display: block;
+  color: var(--primary);
+  font-size: 17px;
+}
+
+.link-card span {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.mail {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 999px;
+  padding: 8px 18px;
+  text-decoration: none;
+  font-weight: 700;
+  word-break: break-all;
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.footer-inner {
+  padding-top: 18px;
+  padding-bottom: 28px;
+}
